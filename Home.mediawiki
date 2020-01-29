@@ -1,6 +1,11 @@
 Welcome to the CSE-TeachingWiki wiki!
 
-[Support for Travel / Research / Etc.]
+* Support/Resources for Career Development
+  * [[Professional Development]] (Conference travel, workshops, etc.)
+* [[Advising]]
+* [[Teaching Support, Management, Ideas]]
+  * [[Room Reservations]]
+
 
 
 Things that you'll find here include:
