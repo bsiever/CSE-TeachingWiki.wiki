@@ -2,8 +2,8 @@
 
 == Room Reservations ==
 
-1. Go to [https://reserve.wustl.edu/] 
-2. The most commonly used option for CSE lab courses is probably in the "Engineering Computer Labs" template
+# Go to [https://reserve.wustl.edu/] 
+# The most commonly used option for CSE lab courses is probably in the "Engineering Computer Labs" template
 
 = Tools = 
 
