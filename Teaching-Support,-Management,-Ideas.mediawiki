@@ -8,8 +8,14 @@
 = Tools = 
 
 * Canvas: The University's Learning Management System (LMS).  
-  * Many of us use Canvas as a grade book system and other tools, like webpages, for content.
-* GradeScope: Application for submission / grading of work. It's widely used for: a) large scale, b) written work.
+** McKelvey School of Engineering would like all instructors to use it to post course syllabi
+** Many of us use Canvas as a grade book system and other tools, like webpages, for content.
+** Using the calendar is helpful to students --- they can see all due dates for all courses in one merged calendar.
+** It has some great features to help students keep up, like being able to easily message students who didn't submit an assignment or didn't do well on something. 
+* [https://gradscope.com GradeScope]: Application for submission / grading of work. It's widely used for: a) large scale, b) written work.  We have a site license for Gradescope
+* [https://slack.com/ Slack]: Messaging apps often used for TA management. 
+* [https://www.polleverywhere.com/ Poll Everywhere] Tool used for in-class polling. (McKelvey has a license)
+* [https://piazza.com/ Piazza]: Commonly used for class forums (Q&A from students and posting announcements)
 
 == Canvas Issues ==
 
