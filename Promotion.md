@@ -1,1 +1,1 @@
-[McKelvey Engineering Policy on Full-Time Teaching-Track Faculty https://engineering.wustl.edu/our-school/leadership/offices/Documents/McKelvey%20Teaching-Track%20Faculty%20Policy.pdf] 
+[https://engineering.wustl.edu/our-school/leadership/offices/Documents/McKelvey%20Teaching-Track%20Faculty%20Policy.pdf McKelvey Engineering Policy on Full-Time Teaching-Track Faculty ] 
