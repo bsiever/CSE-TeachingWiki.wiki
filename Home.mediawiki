@@ -1,5 +1,7 @@
 Welcome to the CSE-TeachingWiki wiki!
 
+[[Promotion]]
+
 [[Professional Development]] (Conference travel, workshops, etc.)
 
 [[Advising Issues]]
