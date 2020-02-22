@@ -10,8 +10,12 @@ Welcome to the CSE-TeachingWiki wiki!
 
 [[Teaching Responsibilities: Classes, Independent Studies, MS Projects, Seminars]]
 
-[[Service Opportunities]]
+[[Service Responsibilities and Opportunities]]
 
+Service is part of career development & advancement (i.e., being a good citizen).  There are different types of service (to students, dept/school/university, and profession)
 
+Examples:
+* Advise a student organizations (ACM, WiCS)
+* Department, School, and University committees
 
 
