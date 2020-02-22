@@ -23,4 +23,28 @@
 
 TAs need to be given access via the WUCRSL system.  One of the CSE office staff can usually provide this access. There are two major categories of access: "Undergraduate Grader" and "Undergraduate TA".  Graders can change grades, but not change much of the content in Canvas.  TAs can change both grades and content (like changing due dates, publishing assignments, etc.)
 
+== University Systems and What They Do ==
+
+=== [https://acadinfo.wustl.edu/WebFAC/Private/WebFAC.asp] WebFAC ===
+
+Web-based Faculty tools.  There are a variety of options on the left menu, including:
+* Faces: Quickly look-up a student and see their ID photo (works best with last name or complete name)
+* 
+* Advisee Reports > Registration Authorization:  Used to authorize advisees ability to register for courses.
+** Note that it's flakey sometimes.  In some cases you may need to change browsers or open an Private Browsing window to be allowed to Authorize students (or clear cookies/cached data)
+* Courses and Rosters: You can view a list of students, download a roster for each course, etc.
+* Course Evaluations: Access to past course evaluations
+* WebSTAC: Link to list of courses (all current courses and your
+
+== WUCRSL ==
+
+"WU Curse El":  Main IT system for managing course, roles, etc.  
+
+Giving TAs permissions/access to courses, like Canvas & GradeScope can be done by setting their permissions in WUCRSL.  This can usually be handled by one of the CSE Office Staff. 
+
+== Lab Computer Software ==
+
+Where to go to see current installations?  Who to talk to to get things added?
+
+== Laptop Loaner Program ==
 
