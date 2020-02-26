@@ -25,7 +25,7 @@ TAs need to be given access via the WUCRSL system.  One of the CSE office staff 
 
 == University Systems and What They Do ==
 
-=== [https://acadinfo.wustl.edu/WebFAC/Private/WebFAC.asp] WebFAC ===
+=== [https://acadinfo.wustl.edu/WebFAC/Private/WebFAC.asp WebFAC] ===
 
 Web-based Faculty tools.  There are a variety of options on the left menu, including:
 * Faces: Quickly look-up a student and see their ID photo (works best with last name or complete name)
@@ -51,3 +51,32 @@ Where to go to see current installations?  Who to talk to to get things added?
 == Recording Videos / Lectures ==
 
 There's a full studio setup in X.  You can get a tour/access by contacting Y.
+
+= Academic Policies, Procedures, and Some CSE Practices =
+
+== Academic Integrity ==
+
+It's best to include a pretty comprehensive academic integrity policy in courses outlining what is allowed and what is not, but the school of engineering has a backstop policy:  [https://engineering.wustl.edu/current-students/student-services/Pages/academic-integrity-policy.aspx McKelvey Academic Integrity Policy]
+
+You should include a list of recommended penalties for different infractions.  Most classes try to ensure that the penalty will be worse than simply omitting the compromised work.  That is, the penalty is generally worse than taking a zero.
+
+Many intro courses have been allowing a short amnesty period.  Students are notified we'll be doing checks and given a window of time to withdraw work no-questions-asked.  
+
+General Process:
+* Report problems & evidence to School of Engineering (Laura Setchfield, Asst. Dean & Registrat, laura.setchfield@wustl.edu) as soon as possible.
+* If student(s) "admit", you just need to coordinate with the Deans office on where/how it's included in the grade.  For example, if it's applied to a single assignment you may do that yourself. If it's an overall reduction in the final grade, you may arrange to do it yourself or see if the Dean's office will take care of it for you.
+* If the student(s) dispute the charge, there will be a panel of faculty/students that will review the case. Both you and the student(s) will have a chance to present your evidence.  Often you are also asked about your academic integrity policies, so it's often best to submit them with the original evidence. 
+
+== Cornerstone / Accommodations == 
+
+Cornerstone proctors exams.
+
+== Special Cases ==
+
+* Title IX (Title 9): [https://titleix.wustl.edu/ Title IX at WashU].  These include a variety of types of discrimination issues. 
+* Extended absences 
+** You're welcome to choose how these are handled.  It may be best to have a well thought out policy (but perhaps not public) for large classes so you can be consistent. 
+** 131 has been taking the following approach:  We have built in opportunities to "recover" from almost any event that just impacts a week.  For more serious things:
+*** If it's near the end of the semester or chances of "recovering academically" seem low AND
+*** If the instructors are contacted by a WashU staff member representing the student (like Engineering Student Services, an Advisor, a university counselor, a title IX representative, etc.) that acknowledges a significant problem that impacted the student for multiple weeks in multiple courses, we consider offering an Incomplete (
+*** Then: We allow the student to re-join the course the following semester at the point where they ceased to participate.  The final grade is based on the merged grades of the two semesters, which in 131 always have the same structure and equivalent work.
