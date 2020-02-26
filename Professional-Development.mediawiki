@@ -6,4 +6,10 @@ The Provost's office supports up to $1000/year for Teaching Track Professional D
 
 == Pedagogical Research ==
 
-Places???
+=== (Post Secondary) Major CS Education Conferences ===
+
+* [https://sigcse.org/sigcse/events/ SIGCSE]
+** [https://sigcse.org/sigcse/events/symposia/index.html SIGCSE (Technical Symposium)]:  Held annually in North America.  Recently most Teaching-Track faculty have been attending regularly.  It's a good venue for CS Education research, professional development, inspiration for teaching, and meeting others in the CS Ed. community. 
+** [https://sigcse.org/sigcse/events/iticse/index.html ITiCSE]: International CS Ed conference.  Quite a bit smaller than SIGCSE and usually held in Europe in the Summer.  The ITiCSE working groups are a great way to be part of a CS Ed paper. 
+** [https://sigcse.org/sigcse/events/icer.html ICER]: Very focused on high quality computing education research.  
+** [https://sigcse.org/sigcse/events/comped/index.html CompEd]:  Currently held every other year (odd years) in an area not covered by SIGCSE and ITiCSE (Ex: Asia). 
