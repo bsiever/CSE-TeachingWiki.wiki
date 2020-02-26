@@ -1,4 +1,4 @@
-Welcome to the CSE-TeachingWiki wiki!
+Welcome to the CSE-Teaching wiki!
 
 [[Promotion]]
 
