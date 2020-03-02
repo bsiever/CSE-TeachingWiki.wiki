@@ -1,13 +1,11 @@
 Welcome to the CSE-Teaching wiki!
 
-[[Promotion]]
+* Work Activities
+** [[Teaching Support, Management, Ideas]]
+** [[Teaching Responsibilities: Classes, Independent Studies, MS Projects, Seminars]]
+** [[Advising Issues]]
 
-[[Professional Development]] (Conference travel, workshops, etc.)
-
-[[Advising Issues]]
-
-[[Teaching Support, Management, Ideas]]
-
-[[Teaching Responsibilities: Classes, Independent Studies, MS Projects, Seminars]]
-
-[[Service Responsibilities and Opportunities]]
+* Career Development
+** [[Promotion]]
+** [[Professional Development]] (Conference travel, workshops, etc.)
+** [[Service Responsibilities and Opportunities]]
