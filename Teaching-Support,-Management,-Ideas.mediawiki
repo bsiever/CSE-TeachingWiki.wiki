@@ -4,6 +4,7 @@
 
 # Go to [https://reserve.wustl.edu/] 
 # The most commonly used option for CSE lab courses is probably in the "Engineering Computer Labs" template
+## Rooms must be reserved more than 5 days in advance using the system.  If you're less than 5 days in advance and can see a room is free, you can email Samantha Lacy (lacy@wustl.edu) and request the room (include the "why"/who, time, etc.).
 
 = Tools = 
 
