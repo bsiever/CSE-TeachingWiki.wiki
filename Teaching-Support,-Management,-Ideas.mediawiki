@@ -26,9 +26,9 @@ TAs need to be given access via the WUCRSL system.  One of the CSE office staff 
 
 == University Systems and What They Do ==
 
-=== [https://acadinfo.wustl.edu/WebFAC/Private/WebFAC.asp] ===
+=== WebFAC ===
 
-Web-based Faculty tools.  There are a variety of options on the left menu, including:
+[https://acadinfo.wustl.edu/WebFAC/Private/WebFAC.asp WebFAC is ] a collection of tools for Faculty.  There are a variety of options on the left menu, including:
 * Faces: Quickly look-up a student and see their ID photo (works best with last name or complete name)
 * 
 * Advisee Reports > Registration Authorization:  Used to authorize advisees ability to register for courses.
@@ -42,6 +42,16 @@ Web-based Faculty tools.  There are a variety of options on the left menu, inclu
 "WU Curse L":  Main IT system for managing course, roles, etc.  
 
 Giving TAs permissions/access to courses, like Canvas & GradeScope can be done by setting their permissions in WUCRSL.  This can usually be handled by one of the CSE Office Staff. 
+
+== myIRB ==
+
+[https://myirb.wusm.wustl.edu/ myIRB]: Portal for submitting requests to the Institutional Review Board (required for doing human subjects research;  required to be able to publish many types of results from pedagogical research. 
+
+Note: IRB representatives hold office hours.  Before planning an intervention that you may want to publish, it may be wise to meet with an IRB rep and file an IRB request.  Their office hours/availability are [https://hrpo.wustl.edu/education/hrpo-education-programs/swat/]
+
+== One ==
+
+[https://one.wustl.edu/ One.wustl.edu]: A search engine for various WUSTL-services. 
 
 == Lab Computer Software ==
 
