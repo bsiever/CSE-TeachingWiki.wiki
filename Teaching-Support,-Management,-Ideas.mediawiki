@@ -26,7 +26,7 @@ TAs need to be given access via the WUCRSL system.  One of the CSE office staff 
 
 == University Systems and What They Do ==
 
-=== [https://acadinfo.wustl.edu/WebFAC/Private/WebFAC.asp WebFAC] ===
+=== [https://acadinfo.wustl.edu/WebFAC/Private/WebFAC.asp] ===
 
 Web-based Faculty tools.  There are a variety of options on the left menu, including:
 * Faces: Quickly look-up a student and see their ID photo (works best with last name or complete name)
