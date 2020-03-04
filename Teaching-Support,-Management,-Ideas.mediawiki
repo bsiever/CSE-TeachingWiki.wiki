@@ -39,7 +39,7 @@ Web-based Faculty tools.  There are a variety of options on the left menu, inclu
 
 == WUCRSL ==
 
-"WU Curse El":  Main IT system for managing course, roles, etc.  
+"WU Curse L":  Main IT system for managing course, roles, etc.  
 
 Giving TAs permissions/access to courses, like Canvas & GradeScope can be done by setting their permissions in WUCRSL.  This can usually be handled by one of the CSE Office Staff. 
 
