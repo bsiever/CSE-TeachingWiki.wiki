@@ -1,6 +1,6 @@
 
 
-== Room Reservations ==
+= Room Reservations (Review Sessions, TA hours, etc.) =
 
 # Go to [https://reserve.wustl.edu/] 
 # The most commonly used option for CSE lab courses is probably in the "Engineering Computer Labs" template
