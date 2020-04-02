@@ -10,3 +10,8 @@ You can pick your own strategy for meeting with students, such as group sessions
 == Misc. Sign-up tools ==
 
 In the future we will probably be able to allow students to sign up via Canvas.  At the moment Bill joins [https://calendly.com/ Calendly] for about a month each semester.  
+
+== Mist Issues == 
+
+* Can students take U College Courses (is there a cost? do they count for credit?)
+** From Ron: "Generally not but it's a question for their 4 year advisor."  
