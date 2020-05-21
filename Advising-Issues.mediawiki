@@ -3,6 +3,8 @@
 
 The [https://www.cse.wustl.edu/~cytron/AdvisingFAQ/ CSE Advising FAQ] answers most questions that students need to be aware of and most things you may need to know too.
 
+== Procedures & Policies ==
+The current [http://bulletin.wustl.edu/ Bulletin] contains a lot of details on degree requirement, policies for credit, etc.
 
 == Meetings == 
 You can pick your own strategy for meeting with students, such as group sessions (talk to Marion about how this works) or individual sign-ups.
@@ -11,7 +13,7 @@ You can pick your own strategy for meeting with students, such as group sessions
 
 In the future we will probably be able to allow students to sign up via Canvas.  At the moment Bill joins [https://calendly.com/ Calendly] for about a month each semester.  
 
-== Mist Issues == 
+== Misc Issues == 
 
 * Can students take U College Courses (is there a cost? do they count for credit?)
 ** From Ron: "Generally not but it's a question for their 4 year advisor."  
