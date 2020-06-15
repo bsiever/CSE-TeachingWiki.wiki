@@ -1,5 +1,9 @@
 Welcome to the CSE-Teaching wiki!
 
+
+* Teaching Practices
+** [[Best Practices for On-Line & On-line at WashU]]
+
 * Work Activities
 ** [[Teaching Support, Management, Ideas]]
 ** [[Teaching Responsibilities: Classes, Independent Studies, MS Projects, Seminars]]
