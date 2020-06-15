@@ -15,4 +15,5 @@ Videos where instructors speak fairly fast and with high enthusiasm are more eng
 | Students engage differently with lecture and tutorial videos | For lectures, focus more on the first-watch experience; for tutorials, add support for rewatching and skimming |
 
 
-Big take-away:  Videos should be organic!
+**Big take-away:  Videos should be organic!**
+
