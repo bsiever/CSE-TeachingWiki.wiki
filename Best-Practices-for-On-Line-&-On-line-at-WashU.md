@@ -14,16 +14,29 @@ This is a multi-objective optimization problem with some serious constraints on 
 
 
 
-# Categories of Concerns 
+# Categories of Concerns and Advice
 
-
+Below are some of the major challenges we face this semester.  For each I've provided a brief summary in the "Bill's Belief" section that may be an ok measure to use as you make decisions.  
 
 ## Content Delivery 
 
+### Advice
+
+**Bill's Beliefs 
+Videos:  Nearly all videos should include an "organic" element. Students should see a face or person briefly or see writing as it's happening. (Evidence and suggestions below)**
+
+### Tools
+
 ## Assessment 
+
+### Advice
+### Tools
+
 
 ## Engagement with Students
 
+### Advice
+### Tools
 
 
 
@@ -32,6 +45,8 @@ This is a multi-objective optimization problem with some serious constraints on 
 
 
 # Video
+
+
 
 From [How Video Production Affects Student Engagement:
 An Empirical Study of MOOC Videos](http://pgbovine.net/publications/edX-MOOC-video-production-and-engagement_LAS-2014.pdf):
