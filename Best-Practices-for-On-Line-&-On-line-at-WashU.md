@@ -1,16 +1,16 @@
 
 # Goals
 
-This is a multi-objective optimization problem with some serious constraints on resources (like your time).
+This is a multi-objective optimization problem with some serious constraints on resources, like your time.
 
 ## Main Goals
 
 1. Maximize student learning
-1. Minimize unproductive work (and ensure that we get maximum utility from any work we do).   In some cases the work now will be an investment that saves time later. 
+1. Minimize unproductive work (and ensure that you get maximum utility from any work you do).   In some cases the work now will be an investment that saves time later. 
 
 ## Minor and "Easy" goals
 
-1. Ensure students can access course resources from a common place. Ideally all students should be able to get to all content by starting at Canvas.  (This doesn't mean you need a Canvas course, but at least well organized links)
+1. Ensure students can access course resources from a common starting point (Canvas). This doesn't mean you need a Canvas course, but at least well organized links to your course content.
 
 
 
