@@ -6,7 +6,7 @@ This is a multi-objective optimization problem with some serious constraints on 
 ## Main Goals
 
 1. Maximize student learning
-1. Minimize unproductive work (and ensure that you get maximum utility from any work you do).   In some cases the work now will be an investment that saves time later. 
+1. Ensure that you get maximum utility from any work you do (minimize unproductive work).   Hopefully prudent use of resources now will "pay off" for a while.
 
 ## Minor and "Easy" goals
 
@@ -21,12 +21,35 @@ Below are some of the major challenges we face this semester.  For each I've pro
 
 ## Content Delivery 
 
+These are purely about simple presentation of content (not about activities that make students engage with it).
+
 ### Advice
 
 **Bill's Beliefs 
 Videos:  Nearly all videos should include an "organic" element. Students should see a face or person briefly or see writing as it's happening. (Evidence and suggestions below)**
 
 ### Tools
+
+#### Video 
+
+| Tool   | Pros | Cons | Example | CSE Contacts |
+|--------|------|------|---------|------------|
+| Katura |      |      |         |            | 
+| Zoom   |      |      |         |            |
+| iMovie |      |      |         |            |
+| Camtasia |    |      |         |            |
+ 
+#### Textbook 
+
+| Tool   | Pros | Cons | Example | CSE Contacts |
+|--------|------|------|---------|------------|
+| zyBooks|      |      |         |            | 
+
+
+#### "Blackboard" replacement 
+
+
+
 
 #### Departmental Experience
 
@@ -51,7 +74,11 @@ Videos:  Nearly all videos should include an "organic" element. Students should 
 
 
 
-
+| Tool   | Pros | Cons | Example | CSE Contacts |
+|--------|------|------|---------|------------|
+| Zoom |      |      |         |            | 
+| Slack   |      |      |         |            |
+| Piazza |      |      |         |            |
 
 
 
