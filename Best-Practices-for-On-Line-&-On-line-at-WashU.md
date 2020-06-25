@@ -35,7 +35,12 @@ Videos:  Nearly all videos should include an "organic" element. Students should 
 
 ## Engagement with Students
 
+
+
 ### Advice
+
+**Bill's Beliefs:  Students commonly perceive that tuition pays for access to your expertise. They should perceive the impact of your expertise on their learning. (Tuition works out to more than $1000 per credit. Each of your students is essentially paying $1000 for access to you)***
+
 ### Tools
 
 
