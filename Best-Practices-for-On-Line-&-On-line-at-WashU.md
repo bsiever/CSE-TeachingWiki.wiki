@@ -11,6 +11,7 @@ This is a multi-objective optimization problem with some serious constraints on 
 ## Minor and "Easy" goals
 
 1. Ensure students can access course resources from a common starting point (Canvas). This doesn't mean you need a Canvas course, but at least well organized links to your course content.
+1. Minimize the tools/software being added or used. (Recommendations below are based on either: 1) McKelvey access, 2) In-house (CSE) expertise, and 3) Some significant benefit that isn't available elsewhere)
 
 
 
