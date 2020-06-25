@@ -62,7 +62,12 @@ Videos:  Nearly all videos should include an "organic" element. Students should 
 #### Departmental Experience
 
 
-## Engagement with Students
+## Engagement & Communication with Students
+
+
+Canvas Announcements
+Piazza "Send Immediately"
+Slack @channel
 
 
 
