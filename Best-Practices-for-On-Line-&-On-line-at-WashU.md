@@ -68,7 +68,7 @@ Videos:  Nearly all videos should include an "organic" element. Students should 
 
 ### Advice
 
-**Bill's Beliefs:  Content is freely available, so tuition pays for access to your expert guidance. Consequently, students should perceive the impact of your expertise on their learning. (Tuition is about $1000/credit. Roughly, $3000 is being paid for each student to get access to you)**
+**Bill's Beliefs:  Content is freely available, so tuition pays for access to your expert guidance. Consequently, students should perceive the impact of your expertise on their learning. (Roughly, $3000 is being paid for each student to get access to you)**
 
 ### Tools
 
