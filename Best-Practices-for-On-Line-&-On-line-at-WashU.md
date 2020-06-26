@@ -23,29 +23,7 @@ Below are some of the major challenges we face this semester.  For each I've pro
 
 [[Content Delivery]]
 
-## Assessment 
-
-
-### Advice
-
-Assessment types
-
-Time limited 
-Due Date
-
-Multiple choice / short answer / essay
-
-Equations 
-
-Coding 
-
-
-
-
-### Tools
-
-#### Departmental Experience
-
+[[Assessment]] 
 
 ## Engagement & Communication with Students
 
