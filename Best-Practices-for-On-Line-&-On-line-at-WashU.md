@@ -17,7 +17,7 @@ Recommendations are based on either: 1) McKelvey access, 2) In-house (CSE) exper
 
 
 
-# Categories of Concerns and Advice
+# Concerns 
 
 Below are some of the major challenges we face this semester.  For each I've provided a brief summary in the "Bill's Belief" section that may be an ok measure to use as you make decisions.  
 
@@ -26,3 +26,5 @@ Below are some of the major challenges we face this semester.  For each I've pro
 [[Assessment]] 
 
 [[Engagement & Communication with Students]]
+
+[[TA Management / Use]]
