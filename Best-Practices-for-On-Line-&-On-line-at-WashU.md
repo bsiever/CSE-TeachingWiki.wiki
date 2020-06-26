@@ -17,4 +17,4 @@ This is an optimization problem with some serious constraints on resources, like
 
 ## [[Engagement & Communication with Students]]
 
-## [[TA Management / Use]]
+## [[TAs (training, how they can facilitate)]]
