@@ -1,9 +1,9 @@
 
 # Goals
 
-This is a multi-objective optimization problem with some serious constraints on resources, like your time.
+This is an optimization problem with some serious constraints on resources, like your time.
 
-## Main Goals
+## Major Goals
 
 1. Maximize student learning
 1. Ensure that you get maximum utility from any work you do (minimize unproductive work).   Hopefully prudent use of resources now will "pay off" for a while.
@@ -34,7 +34,7 @@ Videos:  Nearly all videos should include an "organic" element. Students should 
 
 | Tool   | Pros | Cons | Example | CSE Contacts |
 |--------|------|------|---------|------------|
-| Katura |      |      |         |            | 
+| Kaltura |      |      |         |            | 
 | Zoom   |      |      |         |            |
 | iMovie |      |      |         |            |
 | Camtasia |    |      |         |            |
@@ -64,10 +64,17 @@ Videos:  Nearly all videos should include an "organic" element. Students should 
 
 ## Engagement & Communication with Students
 
-
+Off-line only (non-interactive)
 Canvas Announcements
 Piazza "Send Immediately"
+
+On-line / Live only
+Zoom
+
+Async / Interactive
 Slack @channel
+Microsoft Teams
+
 
 
 
