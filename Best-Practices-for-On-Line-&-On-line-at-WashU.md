@@ -48,7 +48,7 @@ Videos:  Nearly all videos should include an "organic" element. Students should 
 
 #### "Blackboard" replacement 
 
-
+Tablets
 
 
 #### Departmental Experience
@@ -56,7 +56,23 @@ Videos:  Nearly all videos should include an "organic" element. Students should 
 
 ## Assessment 
 
+
 ### Advice
+
+Assessment types
+
+Time limited 
+Due Date
+
+Multiple choice / short answer / essay
+
+Equations 
+
+Coding 
+
+
+
+
 ### Tools
 
 #### Departmental Experience
