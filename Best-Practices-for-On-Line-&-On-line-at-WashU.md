@@ -21,7 +21,7 @@ Recommendations are based on either: 1) McKelvey access, 2) In-house (CSE) exper
 
 Below are some of the major challenges we face this semester.  For each I've provided a brief summary in the "Bill's Belief" section that may be an ok measure to use as you make decisions.  
 
-[Content Delivery]
+[[Content Delivery]]
 
 These are purely about simple presentation of content (not about activities that make students engage with it).
 
