@@ -13,7 +13,7 @@ This is an optimization problem with some serious constraints on resources, like
 1. Ensure students can access course resources from a common starting point (Canvas). This doesn't mean you need a Canvas course, but at least well organized links to your course content.
 1. Maximize consistency between courses for students where possible (and minimize the tools/software being added or used). 
 
-Recommendations below are based on either: 1) McKelvey access, 2) In-house (CSE) expertise, and 3) Some significant benefit that isn't available elsewhere.
+Recommendations are based on either: 1) McKelvey access, 2) In-house (CSE) expertise, and 3) Some significant benefit that isn't available elsewhere.
 
 
 
@@ -21,7 +21,7 @@ Recommendations below are based on either: 1) McKelvey access, 2) In-house (CSE)
 
 Below are some of the major challenges we face this semester.  For each I've provided a brief summary in the "Bill's Belief" section that may be an ok measure to use as you make decisions.  
 
-## Content Delivery 
+[Content Delivery]
 
 These are purely about simple presentation of content (not about activities that make students engage with it).
 
