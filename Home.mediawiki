@@ -13,3 +13,6 @@ Welcome to the CSE-Teaching wiki!
 ** [[Promotion]]
 ** [[Professional Development]] (Conference travel, workshops, etc.)
 ** [[Service Responsibilities and Opportunities]]
+
+* Resources
+** [[Engineering Faculty]]
