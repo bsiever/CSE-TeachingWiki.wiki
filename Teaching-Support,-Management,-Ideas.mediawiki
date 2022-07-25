@@ -59,6 +59,8 @@ Where to go to see current installations?  Who to talk to to get things added?
 
 == Laptop Loaner Program ==
 
+Contact EIT
+
 == Recording Videos / Lectures ==
 
 There's a full studio setup in X.  You can get a tour/access by contacting Y.
@@ -97,3 +99,7 @@ Cornerstone proctors exams.  See [https://students.wustl.edu/disability-resource
 == Discretionary Funds ==
 
 * [As of 20201]: "All teaching faculty have $2k per fiscal year (July – June).  It can roll forward 1 year if not spent if you have some additional expenses that you need it for."  Purchases/use has to be approved by the department chair. 
+
+== External Resources ==
+
+Piazza forum for Teaching Track Faculty:  http://piazza.com/sigcse/other/teachingtrackfaculty ; Access code: teach
